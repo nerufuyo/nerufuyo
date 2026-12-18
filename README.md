@@ -1,28 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Listyo Adi, software engineer in Tokyo. Rust, Go, TypeScript, Flutter." width="100%">
-</picture>
+<img src="assets/banner-light.png" alt="Listyo Adi, software engineer in Tokyo. Rust, Go, TypeScript, Flutter." width="100%">
 
-I'm Listyo Adi, a software engineer in Tokyo.
+I'm Listyo Adi, a software engineer based in Tokyo.
 
-- Write Rust, Go, TypeScript and Flutter
-- Currently rebuilding parts of the GNOME desktop
+**What I do**
+- Mobile apps in Flutter
+- Backends and bots in Rust and Go
+- Web and tooling in TypeScript
 
-## Projects
+**What I'm into**
+- The Linux desktop. Right now I'm building GNOME extensions: a dock, search, tiling and window blur
 
-**[niro-control](https://github.com/nerufuyo/niro-control)** — GNOME desktop extensions
-- Notch-style island on the top bar
-- macOS-style dock
-- Spotlight-style search, tiling, window blur
-- `.rpm` and `.deb` for Fedora and Ubuntu
-
-**[nerubot](https://github.com/nerufuyo/nerubot)** — Discord bot in Rust
-- AI chat through DeepSeek
-- Moderation, roasts, server stats
-- PostgreSQL and Redis
-
-**[kantongku](https://github.com/nerufuyo/kantongku)** — Money tracker in Flutter
-- Logs daily income and expenses
-- Kantong is Indonesian for pocket
-
-[neruwork.com](https://neruwork.com) · [LinkedIn](https://www.linkedin.com/in/listyoap/) · [Discord](https://discord.com/users/333202281535373313)
+**Find me**
+- Portfolio: [neruwork.com](https://neruwork.com)
+- [LinkedIn](https://www.linkedin.com/in/listyoap/)
+- [Discord](https://discord.com/users/333202281535373313)
