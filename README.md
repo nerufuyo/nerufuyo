@@ -1,4 +1,4 @@
-<img src="assets/banner-neruwork.jpg" alt="Listyo Adi, forward deployed engineer. “Taking a new step, uttering a new word is what they fear most.” Fyodor Dostoevsky, Crime and Punishment." width="100%">
+<img src="assets/banner-moon.jpg" alt="Listyo Adi, forward deployed engineer. “Taking a new step, uttering a new word is what they fear most.” Fyodor Dostoevsky, Crime and Punishment." width="100%">
 
 I'm Listyo Adi, a forward deployed engineer in Jakarta. I join your team and help you ship web, mobile and AI products. Real ones, not demos. 5 years, 25+ engineers led.
 
