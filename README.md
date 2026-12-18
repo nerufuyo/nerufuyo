@@ -1,4 +1,4 @@
-<img src="assets/banner-moon.jpg" alt="Listyo Adi, forward deployed engineer. “Taking a new step, uttering a new word is what they fear most.” Fyodor Dostoevsky, Crime and Punishment." width="100%">
+<img src="assets/banner-mono.jpg" alt="Listyo Adi, forward deployed engineer. “Taking a new step, uttering a new word is what they fear most.” Fyodor Dostoevsky, Crime and Punishment." width="100%">
 
 I'm Listyo Adi, a forward deployed engineer in Jakarta. I join your team and help you ship web, mobile and AI products. Real ones, not demos. 5 years, 25+ engineers led.
 
@@ -17,6 +17,6 @@ Mostly Flutter, TypeScript, Rust and Go.
 
 **Find me**
 
-<a href="https://neruwork.com"><img src="assets/bracket-portfolio.png" alt="Portfolio: neruwork.com" height="44"></a>&nbsp;
-<a href="https://www.linkedin.com/in/listyoap/"><img src="assets/bracket-linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;
-<a href="https://discord.com/users/333202281535373313"><img src="assets/bracket-discord.png" alt="Discord" height="44"></a>
+<a href="https://neruwork.com"><img src="assets/mono-portfolio.png" alt="Portfolio: neruwork.com" height="44"></a>&nbsp;
+<a href="https://www.linkedin.com/in/listyoap/"><img src="assets/mono-linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;
+<a href="https://discord.com/users/333202281535373313"><img src="assets/mono-discord.png" alt="Discord" height="44"></a>
