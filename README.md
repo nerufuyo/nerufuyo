@@ -12,6 +12,6 @@ I'm Listyo Adi, a software engineer based in Tokyo.
 
 **Find me**
 
-<a href="https://neruwork.com"><img src="assets/btn-portfolio.png" alt="Portfolio: neruwork.com" height="44"></a>&nbsp;
-<a href="https://www.linkedin.com/in/listyoap/"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;
-<a href="https://discord.com/users/333202281535373313"><img src="assets/btn-discord.png" alt="Discord" height="44"></a>
+<a href="https://neruwork.com"><img src="assets/glass-portfolio.png" alt="Portfolio: neruwork.com" height="44"></a>&nbsp;
+<a href="https://www.linkedin.com/in/listyoap/"><img src="assets/glass-linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;
+<a href="https://discord.com/users/333202281535373313"><img src="assets/glass-discord.png" alt="Discord" height="44"></a>
