@@ -7,8 +7,11 @@ I'm Listyo Adi, a software engineer based in Tokyo.
 - Backends and bots in Rust and Go
 - Web and tooling in TypeScript
 
-**What I'm into**
-- The Linux desktop. Right now I'm building GNOME extensions: a dock, search, tiling and window blur
+**Curious about**
+- **Crypto and Web3**: how money works when no bank is in the middle
+- **AI**: getting models to do useful work in bots and dev tools
+- **Homelab**: self-hosting on my own hardware
+- **Desktop design**: making the Linux desktop feel deliberate. Currently building GNOME extensions: a dock, search, tiling and window blur
 
 **Find me**
 
