@@ -3,23 +3,17 @@
   <img src="assets/banner-light.png" alt="Listyo Adi, software engineer in Tokyo. Rust, Go, TypeScript, Flutter." width="100%">
 </picture>
 
-Hi, I'm Listyo Adi, a software engineer in Tokyo. I build mobile apps, backends and developer tools, and I can't leave my Linux desktop alone.
+I'm Listyo, a software engineer in Tokyo. I write Rust, Go, TypeScript and Flutter. Lately I've been rebuilding parts of the GNOME desktop.
 
-## Featured projects
+## Projects
 
 **[niro-control](https://github.com/nerufuyo/niro-control)**
-A complete desktop shell for GNOME on Wayland, installed as one package: a top-bar island with music and timers, a macOS-style dock, Spotlight-like search, tiling, window blur and a control panel. Ships as `.rpm` and `.deb` for Fedora and Ubuntu. TypeScript.
+GNOME extensions that give the desktop one look: a notch on the top bar, a macOS-style dock, Spotlight-style search, tiling and window blur. Packages for Fedora and Ubuntu.
 
 **[nerubot](https://github.com/nerufuyo/nerubot)**
-A Discord bot written in Rust. AI chat, moderation, server analytics and reminders, backed by PostgreSQL and Redis.
+Discord bot in Rust. Chats through DeepSeek, moderates, roasts people, keeps server stats.
 
 **[kantongku](https://github.com/nerufuyo/kantongku)**
-A Flutter app for tracking daily income and expenses.
+Money tracker in Flutter. Kantong is Indonesian for pocket.
 
-## Stack
-
-Rust, Go, TypeScript, Flutter
-
-## Contact
-
-Have something to build? [neruwork.com](https://neruwork.com) · [LinkedIn](https://www.linkedin.com/in/listyoap/) · [Discord](https://discord.com/users/333202281535373313)
+[neruwork.com](https://neruwork.com) · [LinkedIn](https://www.linkedin.com/in/listyoap/) · [Discord](https://discord.com/users/333202281535373313)
