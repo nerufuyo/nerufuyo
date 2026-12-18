@@ -11,6 +11,7 @@ I'm Listyo Adi, a software engineer based in Tokyo.
 - The Linux desktop. Right now I'm building GNOME extensions: a dock, search, tiling and window blur
 
 **Find me**
-- Portfolio: [neruwork.com](https://neruwork.com)
-- [LinkedIn](https://www.linkedin.com/in/listyoap/)
-- [Discord](https://discord.com/users/333202281535373313)
+
+<a href="https://neruwork.com"><img src="assets/btn-portfolio.png" alt="Portfolio: neruwork.com" height="40"></a>&nbsp;
+<a href="https://www.linkedin.com/in/listyoap/"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="40"></a>&nbsp;
+<a href="https://discord.com/users/333202281535373313"><img src="assets/btn-discord.png" alt="Discord" height="40"></a>
